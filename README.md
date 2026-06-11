@@ -27,10 +27,16 @@ The only new information that ever enters the tailored output comes from **your 
 ## Installation
 
 1. In GitHub, click the green **Code** button with the down arrow, then click on **Download ZIP**.
+
+![Download Skill](assets/download-skill.png)
+
 2. Update assets/master_resume.txt with your actual resume facts, and update the zip with this updated file.
 3. Go to [https://claude.ai/customize/skills](https://claude.ai/customize/skills).
 4. Click the **+** button to add a skill.
 5. Hover over the **Create skill** menu item, and select **Upload a skill**.
+
+![Upload Skill](assets/upload-skill.png)
+
 6. Drag and drop the `.zip` file, or click to browse to it and upload it.
 
 ## Usage
