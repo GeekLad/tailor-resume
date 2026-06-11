@@ -1,0 +1,67 @@
+================================================================================
+                         MASTER RESUME TEMPLATE
+================================================================================
+
+INSTRUCTIONS FOR THE USER:
+1. Replace EVERY placeholder marked with [BRACKETS] with your own information.
+2. Do NOT invent companies, titles, dates, metrics, or skills you do not have.
+3. This file is the SINGLE SOURCE OF TRUTH for all tailoring — only facts
+   listed here may appear in any tailored resume output.
+4. Keep the section structure intact; the skill relies on it.
+
+================================================================================
+
+[YOUR FULL NAME]
+[City, ST] | [Phone Number] | [Email Address] | [LinkedIn URL or Portfolio URL]
+[Credential 1] | [Credential 2] | [Credential 3]
+
+
+PROFESSIONAL SUMMARY
+
+[A concise 3–5 sentence summary of your career, strengths, and what you bring to
+a target role. Tailoring will rewrite this per JD, but the master version
+should capture your core identity.]
+
+
+CORE COMPETENCIES
+
+[Category 1]: [Skill A], [Skill B], [Skill C], [Skill D]
+
+[Category 2]: [Skill E], [Skill F], [Skill G]
+
+[Category 3]: [Skill H], [Skill I], [Skill J], [Skill K]
+
+[Category 4]: [Skill L], [Skill M]
+
+Languages: [Language 1 (Proficiency)], [Language 2 (Proficiency)]
+
+
+PROFESSIONAL EXPERIENCE
+
+[Company Name]
+[City, ST]
+[Job Title]
+[Start Month YYYY] - [End Month YYYY or Present]
+- [Achievement-oriented bullet: strong verb + context + outcome/metric]
+- [Another bullet highlighting scope, tools, or business impact]
+- [Optional third bullet]
+
+[Company Name]
+[City, ST]
+[Job Title]
+[Start Month YYYY] - [End Month YYYY or Present]
+- [Achievement-oriented bullet]
+- [Achievement-oriented bullet]
+
+[Repeat blocks for every role. If you held multiple roles at one company,
+list each as its own block with the company name repeated.]
+
+
+EDUCATION
+
+[University Name] -- [Degree Name] ([Start Month YYYY] - [End Month YYYY])
+[University Name] -- [Degree Name] ([Start Month YYYY] - [End Month YYYY])
+
+================================================================================
+END OF TEMPLATE
+================================================================================
